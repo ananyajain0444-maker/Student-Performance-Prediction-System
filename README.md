@@ -91,11 +91,6 @@ python src/evaluate.py
 uvicorn main:app --reload
 ```
 
-📍 Open API Docs:
-http://127.0.0.1:8000/docs
-
----
-
 ## 📊 Model Outputs
 
 ### Confusion Matrix
