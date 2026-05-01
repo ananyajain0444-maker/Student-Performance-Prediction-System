@@ -95,17 +95,16 @@ uvicorn main:app --reload
 
 ### Confusion Matrix
 
-![Confusion Matrix](images/confusion_matrix.png)
+![Confusion Matrix](outputs/confusion_matrix.png)
 
 ### Feature Importance
 
-![Feature Importance](images/feature_importance.png)
+![Feature Importance](outputs/feature_importance.png)
 
 ### Risk Distribution
 
-![Risk Distribution](images/risk_distribution.png)
+![Risk Distribution](outputs/risk_distribution.png)
 
----
 
 ## 📈 Key Insights
 
